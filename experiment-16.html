@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select and Textarea</title>
+</head>
+<body>
+
+    <h1>Student Feedback Form</h1>
+
+    <form>
+
+        <label for="course">Select Course:</label>
+
+        <select id="course" name="course">
+            <option value="btech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="mca">MCA</option>
+        </select>
+
+        <br><br>
+
+        <label for="message">Your Feedback:</label><br>
+
+        <textarea id="message"
+                  name="message"
+                  rows="5"
+                  cols="30">
+        </textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+        <button type="reset">Reset</button>
+
+        <button type="button"
+                onclick="alert('Hello Student!')">
+            Click Me
+        </button>
+
+    </form>
+
+</body>
+</html>
