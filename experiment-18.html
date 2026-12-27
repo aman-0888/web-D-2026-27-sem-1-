@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Admission Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            margin: 20px;
+        }
+
+        header, footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        main {
+            background: white;
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        input, select {
+            padding: 8px;
+            margin: 8px 0;
+            width: 95%;
+        }
+
+        button {
+            background: #003366;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#main">Skip to Main Content</a>
+
+    <header>
+        <h1>Student Admission Portal</h1>
+        <p>Welcome to Our College</p>
+    </header>
+
+    <main id="main">
+
+        <h2>Course Details</h2>
+
+        <table>
+            <tr>
+                <th>Course</th>
+                <th>Duration</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech</td>
+                <td>4 Years</td>
+            </tr>
+
+            <tr>
+                <td>BCA</td>
+                <td>3 Years</td>
+            </tr>
+        </table>
+
+        <h2>Admission Form</h2>
+
+        <form action="submit.php" method="post">
+
+            <label for="name">Student Name:</label>
+            <input type="text" id="name"
+                   name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   name="email" required>
+
+            <label for="mobile">Mobile Number:</label>
+            <input type="text" id="mobile"
+                   name="mobile"
+                   pattern="[0-9]{10}"
+                   required>
+
+            <label for="course">Select Course:</label>
+
+            <select id="course" name="course" required>
+                <option value="">Select Course</option>
+                <option value="btech">B.Tech</option>
+                <option value="bca">BCA</option>
+            </select>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age"
+                   name="age"
+                   min="18" max="30"
+                   required>
+
+            <button type="submit">Apply Now</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2026 Student Admission Portal</p>
+    </footer>
+
+</body>
+</html>
